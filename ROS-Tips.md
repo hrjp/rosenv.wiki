@@ -12,7 +12,15 @@ target_link_libraries(sample_node ${catkin_LIBRARIES})
 ```bash
 rosbag record -a
 ```
+#### 指定したtopicを記録
+```bash
+rosbag record /topic1 /topic2
+```
 #### rosbag play lego-loam
 ```bash
 rosbag play *.bag --clock --topic /velodyne_points
+```
+#### 保存するファイル名指定
+```bash
+rosbag record -O file.bag
 ```
