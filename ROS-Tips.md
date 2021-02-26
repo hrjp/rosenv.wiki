@@ -16,11 +16,21 @@ rosbag record -a
 ```bash
 rosbag record /topic1 /topic2
 ```
-#### rosbag play lego-loam
-```bash
-rosbag play *.bag --clock --topic /velodyne_points
-```
 #### 保存するファイル名指定
 ```bash
 rosbag record -O file.bag
+```
+
+
+#### 2倍速再生
+```bash
+rosbag play robot_bag.bag -r 2.0 --clock
+```
+#### ループ再生
+```bash
+rosbag play robot_bag.bag -l
+```
+#### rosbag play lego-loam
+```bash
+rosbag play *.bag --clock --topic /velodyne_points
 ```
