@@ -34,7 +34,7 @@ rosbag play robot_bag.bag -l
 ```bash
 rosbag play *.bag --clock --topic /velodyne_points
 ```
-
+### ROSノードのテンプレート集
 ```c++
 /**
 * @file sample.cpp
@@ -46,12 +46,10 @@ rosbag play *.bag --clock --topic /velodyne_points
 
 #include <ros/ros.h>
 
-
 #include <iostream>
 #include <string>
 #include <fstream>
 #include <sstream>
-
 
 using namespace std;
 
@@ -65,10 +63,8 @@ int main(int argc, char **argv){
     //param setting
     ros::NodeHandle pn("~");
 
-
     while (n.ok())  {
         
-
         ros::spinOnce();//subsucriberの割り込み関数はこの段階で実装される
         loop_rate.sleep();
         
