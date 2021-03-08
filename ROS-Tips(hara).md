@@ -34,7 +34,7 @@ rosbag play robot_bag.bag -l
 ```bash
 rosbag play *.bag --clock --topic /velodyne_points
 ```
-### ROSノードのテンプレート集
+### ROSノードのテンプレート
 ```c++
 /**
 * @file sample.cpp
