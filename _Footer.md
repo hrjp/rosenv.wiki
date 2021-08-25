@@ -1,5 +1,5 @@
--Ubuntu software setup
+## Ubuntu software setup
 
-vscode
-docker
-terminator
+- vscode
+- docker
+- terminator
