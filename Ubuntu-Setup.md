@@ -3,3 +3,4 @@
 - vscode
 - docker
 - terminator
+- Mozc
