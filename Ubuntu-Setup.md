@@ -2,13 +2,13 @@
 ---
 ## はじめにインストールするソフトウェア
 
-#### - vscode
+#### vscode
 ###### Code Editor
 
-#### - docker
+#### docker
 
-#### - terminator
+#### terminator
 ###### terminal分割ソフト
 
-#### - Mozc
+#### Mozc
 ###### 日本語入力
