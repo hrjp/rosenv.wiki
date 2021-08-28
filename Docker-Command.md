@@ -1,6 +1,6 @@
 ### 適宜コマンドの先頭に sudo をつける
 ---
-## dockerコンテナの外で使うコマンド
+## Dockerコンテナの外で使うコマンド
 #### Imageの取得
 ```bash
 docker pull  Image_name
