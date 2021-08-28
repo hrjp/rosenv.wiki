@@ -1,13 +1,26 @@
+
 #### Imageの取得
 ```bash
-docker pull ubuntu:18.04 
+docker pull  Image_name
 ```
+
 #### コンテナの起動
 ```bash
 docker start container_name
 ```
-## rosbag
-#### 全てのtopicを記録
+
+#### コンテナの起動
 ```bash
-rosbag record -a
+docker start container_name
 ```
+
+#### コンテナに入る
+```bash
+docker attach container_name
+```
+
+#### 複数のターミナルからコンテナに入る
+```bash
+docker exec -it container_name　/bin/bash
+```
+
