@@ -1,5 +1,6 @@
 #### 適宜コマンドの先頭に sudo をつける
 
+## dockerの外で使うコマンド
 #### Imageの取得
 ```bash
 docker pull  Image_name
@@ -28,4 +29,18 @@ docker exec -it container_name　/bin/bash
 #### dockerからdisplayへのアクセスを許可(GUIを使うのに必要)
 ```bash
 xhost +
+```
+
+#### 現在起動しているコンテナの一覧を表示
+```bash
+docker ps
+```
+
+---
+
+## Dockerコンテナ内部で使うコマンド
+
+#### コンテナから出る
+```bash
+exit
 ```
