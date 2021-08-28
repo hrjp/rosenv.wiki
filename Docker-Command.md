@@ -36,6 +36,11 @@ xhost +
 docker ps
 ```
 
+#### 全てコンテナの一覧を表示
+```bash
+docker ps -a
+```
+
 ---
 
 ## Dockerコンテナ内部で使うコマンド
