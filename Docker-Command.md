@@ -24,3 +24,7 @@ docker attach container_name
 docker exec -it container_name　/bin/bash
 ```
 
+#### dockerからdisplayへのアクセスを許可(GUIを使うのに必要)
+```bash
+xhost +
+```
