@@ -10,9 +10,9 @@ docker pull  Image_name
 docker start container_name
 ```
 
-#### コンテナの起動
+#### コンテナの作成
 ```bash
-docker start container_name
+docker run -it --name container_name Image_name
 ```
 
 #### コンテナに入る
