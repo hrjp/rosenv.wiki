@@ -1,7 +1,11 @@
 
 ## [Docker Install](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html)
 
-### 適宜コマンドの先頭に sudo をつける
+### sudoを永続的に消す
+```bash
+sudo gpasswd -a $USER docker
+```
+
 ---
 ## Dockerコンテナの外で使うコマンド
 #### Imageの取得
