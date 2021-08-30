@@ -33,10 +33,16 @@ docker attach container_name
 docker exec -it container_name　/bin/bash
 ```
 
-#### dockerからdisplayへのアクセスを許可(GUIを使うのに必要)
+#### dockerからdisplayへのアクセスを許可(GUIを使うのに必要)(すべて許可なので危険)
 ```bash
 xhost +
 ```
+
+#### 指定したコンテナからdisplayへのアクセスを許可(GUIを使うのに必要)(こっちのほうが安全)
+```bash
+xhost local:containner_id
+```
+
 
 #### 現在起動しているコンテナの一覧を表示
 ```bash
