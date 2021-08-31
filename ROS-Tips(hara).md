@@ -73,3 +73,28 @@ int main(int argc, char **argv){
     return 0;
 }
 ```
+
+### VSCodeでROSの入力補完を有効にする
+Control + Shift + Pでコマンド画面を出してC/C++ Edit Configuratons (JSON)を開く
+```json
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/home/catkin_ws/devel/include/**",
+                "/opt/ros/melodic/include/**",
+                "/usr/include/**"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c11",
+            "cppStandard": "c++14",
+            "intelliSenseMode": "linux-clang-x64"
+        }
+    ],
+    "version": 4
+}
+```
+
