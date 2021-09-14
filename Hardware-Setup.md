@@ -1,4 +1,4 @@
-# Velodyne
+# Velodyne(HDL-32E)
 #### 1.ネットワークの設定
 
 #### 2.
