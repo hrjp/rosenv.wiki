@@ -6,3 +6,4 @@
 ### [Docker Command](https://github.com/hrjp/rosenv/wiki/Docker-Command)
 ### [Ubuntu Tips](https://github.com/hrjp/rosenv/wiki/Ubuntu-Tips)
 ### [Ubuntu Setup](https://github.com/hrjp/rosenv/wiki/Ubuntu-Setup)
+### [Hardware Setup](https://github.com/hrjp/rosenv/wiki/Hardware-Setup)
