@@ -2,11 +2,20 @@
 ```bash
 catkin_create_pkg rospackage_test roscpp rospy std_msgs tf 
 ```
+
 #### cmakelist.txtの設定
 ```bash
 add_executable(sample_node src/sample_node.cpp)
 target_link_libraries(sample_node ${catkin_LIBRARIES})
 ```
+
+## rosdep
+srcの部分はrosdepを実行したいディレクトリを指定
+```bash
+rosdep install -i --from-paths src
+```
+
+
 ## rosbag
 #### 全てのtopicを記録
 ```bash
