@@ -30,7 +30,7 @@ docker attach container_name
 
 #### 複数のターミナルからコンテナに入る
 ```bash
-docker exec -it container_name　/bin/bash
+docker exec -it container_name /bin/bash
 ```
 
 #### dockerからdisplayへのアクセスを許可(GUIを使うのに必要)(すべて許可なので危険)
