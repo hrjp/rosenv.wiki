@@ -54,6 +54,16 @@ docker ps
 docker ps -a
 ```
 
+#### コンテナの削除
+```bash
+docker rm [コンテナID]
+```
+
+#### imageの削除
+```bash
+docker rmi [イメージID]
+```
+
 ---
 
 ## Dockerコンテナ内部で使うコマンド
