@@ -64,11 +64,16 @@ docker rm [コンテナID]
 docker rmi [イメージID]
 ```
 
+#### imageの削除
+```bash
+docker rmi [イメージID]
+```
+
 ---
 
 ## Dockerコンテナ内部で使うコマンド
 
-#### コンテナから出る
+#### dockerコンテナからimageを作成
 ```bash
-exit
+docker commit container_name image_name:tag
 ```
