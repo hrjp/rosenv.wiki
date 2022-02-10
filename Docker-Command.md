@@ -64,9 +64,9 @@ docker rm [コンテナID]
 docker rmi [イメージID]
 ```
 
-#### imageの削除
+#### Dockerfileからイメージを作成
 ```bash
-docker rmi [イメージID]
+docker build -t image_name:tag_name /dockerfile_dir
 ```
 
 ---
