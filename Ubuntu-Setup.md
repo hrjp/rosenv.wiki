@@ -25,3 +25,19 @@
 ## network ipv4
 ip: 192.168.1.100
 netmask: 255.255.255.0
+
+# step
+## 1. install git
+```bash
+sudo apt install -y git
+```
+## 2. software install 
+```bash
+git clone https://github.com/hrjp/rosenv
+./rosenv/software_setup.bash
+```
+
+
+
+
+
