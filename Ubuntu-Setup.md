@@ -41,6 +41,19 @@ git clone https://github.com/hrjp/rosenv
 ```bash
 ./rosenv/docker_install.bash
 ```
+## 4. GPU搭載の場合　Nvidia driver install
+cuda install 不要
+[ubuntuにCUDA、nvidiaドライバをインストールするメモ](https://qiita.com/porizou1/items/74d8264d6381ee2941bd)
+
+## 5. reboot
+```bash
+reboot
+```
+
+## 6. 各種ソフトウェアをinstall
+* vscode
+* slack
+
 
 
 
