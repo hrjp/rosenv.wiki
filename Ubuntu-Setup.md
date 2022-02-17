@@ -35,7 +35,14 @@ sudo apt install -y git
 ```bash
 git clone https://github.com/hrjp/rosenv
 ./rosenv/software_setup.bash
+reboot
 ```
+
+## 3. docker install
+```bash
+./rosenv/docker_install.bash
+```
+
 
 
 
