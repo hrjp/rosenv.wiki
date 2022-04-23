@@ -43,7 +43,7 @@ sudo systemctl restart docker
 ## 9. シリアルデバイスの名前を固定する
 このリポジトリの[99-serial.rules](https://github.com/hrjp/rosenv/blob/main/99-serial.rules)を/etc/udev/rules.dにコピーする
 ```bash
-cp rosenv/99-serial.rules /etc/udev/rules.d
+sudo cp rosenv/99-serial.rules /etc/udev/rules.d
 ```
 
 
