@@ -12,7 +12,7 @@ target_link_libraries(sample_node ${catkin_LIBRARIES})
 ## rosdep
 srcの部分はrosdepを実行したいディレクトリを指定
 ```bash
-rosdep install -i --from-paths src
+rosdep install -i -y --from-paths src
 ```
 
 
