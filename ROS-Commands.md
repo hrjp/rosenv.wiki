@@ -60,8 +60,6 @@ rosbag play *.bag --clock --topic /velodyne_points
 #include <fstream>
 #include <sstream>
 
-using namespace std;
-
 int main(int argc, char **argv){
     
     ros::init(argc, argv, "wp_loader_node");
