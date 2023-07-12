@@ -1,3 +1,8 @@
+### ssh key setup
+```bash
+ssh-keygen -t rsa && cat ~/.ssh/id_rsa.pub
+```
+
 #### パッケージの作成
 ```bash
 catkin_create_pkg rospackage_test roscpp rospy std_msgs tf 
