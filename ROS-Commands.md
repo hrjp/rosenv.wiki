@@ -18,7 +18,7 @@ target_link_libraries(sample_node ${catkin_LIBRARIES})
 ```bash
 function(create_node node_name)
   add_executable(${node_name} src/${node_name}.cpp)
-  target_link_libraries(${node_name} ${catkin_LIBRARIES} ${PROJECT_NAME})
+  target_link_libraries(${node_name} ${catkin_LIBRARIES})
 endfunction()
 
 #使うとき
