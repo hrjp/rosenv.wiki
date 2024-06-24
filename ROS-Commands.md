@@ -14,6 +14,17 @@ add_executable(sample_node src/sample_node.cpp)
 target_link_libraries(sample_node ${catkin_LIBRARIES})
 ```
 
+#### cmakelist.txtの関数化
+```bash
+function(create_node node_name)
+  add_executable(${node_name} src/${node_name}.cpp)
+  target_link_libraries(${node_name} ${catkin_LIBRARIES} ${PROJECT_NAME})
+endfunction()
+
+#使うとき
+create_example_node(hogehoge)
+```
+
 ## rosdep
 srcの部分はrosdepを実行したいディレクトリを指定
 ```bash
