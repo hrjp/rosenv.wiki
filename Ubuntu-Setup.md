@@ -45,7 +45,11 @@ sudo systemctl restart docker
 ```bash
 sudo cp rosenv/99-serial.rules /etc/udev/rules.d
 ```
-
+## 10. tmux
+マウスでウィンドウ移動できるようにする
+```bash
+touch ~/.tmux.conf && echo "set-option -g mouse on" > ~/.tmux.conf
+```
 
 ---
 
