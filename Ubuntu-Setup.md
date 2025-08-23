@@ -12,7 +12,7 @@ git clone https://github.com/hrjp/rosenv
 
 ## 3. docker install
 ```bash
-./rosenv/docker_install.bash
+curl https://get.docker.com | sudo sh
 ```
 ## 4. GPU搭載の場合　Nvidia driver install
 # 先にSecure boot をoffにしておく
